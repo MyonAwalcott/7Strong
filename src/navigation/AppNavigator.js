@@ -34,3 +34,6 @@ const AppNavigator = () => {
     </Stack.Navigator>
   );
 };
+
+// This line was missing. It makes the component available to be imported in other files.
+export default AppNavigator;

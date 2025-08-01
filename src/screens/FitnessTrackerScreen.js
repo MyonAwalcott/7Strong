@@ -114,7 +114,6 @@ const FitnessTrackerScreen = () => {
         </SafeAreaView>
     );
 };
-export default FitnessTrackerScreen;
 
 const styles = StyleSheet.create({
   container: {
@@ -278,3 +277,5 @@ const styles = StyleSheet.create({
     color: theme.lightText,
   },
 });
+
+export default FitnessTrackerScreen;

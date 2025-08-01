@@ -59,7 +59,7 @@ const DashboardScreen = ({ navigation }) => {
         </SafeAreaView>
     );
 };
-export default DashboardScreen;
+
 
 const styles = StyleSheet.create({
   container: {
@@ -223,3 +223,5 @@ const styles = StyleSheet.create({
     color: theme.lightText,
   },
 });
+
+export default DashboardScreen;

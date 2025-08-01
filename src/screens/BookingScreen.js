@@ -40,7 +40,7 @@ const BookingScreen = ({ route }) => {
         </SafeAreaView>
     );
 };
-export default BookingScreen;
+
 
 const styles = StyleSheet.create({
   container: {
@@ -204,3 +204,5 @@ const styles = StyleSheet.create({
     color: theme.lightText,
   },
 });
+
+export default BookingScreen;
